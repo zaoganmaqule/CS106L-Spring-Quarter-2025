@@ -1,0 +1,17 @@
+Before submitting this file, make sure that there are no more TODO
+placeholders remaining in the file (and remove this comment too).
+
+Marriage Pact
+-------------
+
+Q1. It is your choice to use either an ordered or unordered set. In a few sentences, what are some of the tradeoffs between the two? Additionally, please give an example (that has not been shown in lecture) of a valid hash function that could be used to hash student names for an unordered set.
+A1. TODO
+
+Q2. Note that we are saving pointers to names in the queue, not names themselves. Why might this be desired in this problem? What happens if the original set where the names are stored goes out of scope and the pointers are referenced?
+A2. TODO
+
+在提交此文件之前，请确保文件中不再有“TODO”占位符（并且也要删除此注释）。
+婚姻契约-------------
+
+Q1.您可以选择使用有序集合还是无序集合。简而言之，这两种方式之间存在哪些差异呢？另外，请给出一个（在课堂上未展示过的）有效的哈希函数示例，该函数可用于对无序集合中的学生姓名进行哈希处理。A1.待办事项
+问题 2.请注意，我们是在队列中保存名称的指针，而非名称本身。在这个问题中，为何会希望这样做呢？如果存储名称的原始集合超出作用域，而这些指针又被引用了，会发生什么情况？
